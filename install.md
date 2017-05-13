@@ -1,19 +1,19 @@
-#Installation
+#安装
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
+安装 -> [[基础|Basics]] -> [[权限|Permissions]] -> [[其他?|Others?]]
 </center></h3></td></tr></table>
 
-Welcome. We're glad you're here at our humble little wiki. This is a _very_ brief installation guide as there isn't much to do!
+欢迎. 我们很高兴你能来到我们谦虚的小wiki. 这是一个_非常_简短的安装说明, 没有太多需要做的!
 
-For an english language video tutorial [check here](http://www.youtube.com/watch?v=CN0MA_TykSk) - thanks to Koz4Christ
+英语教程 [check here](http://www.youtube.com/watch?v=CN0MA_TykSk) - 感谢 Koz4Christ
 
-For a spanish language video tutorial [check here](http://www.youtube.com/watch?v=VJYISGaFuCw) - thanks to LastWishSpain
+西班牙语教程 [check here](http://www.youtube.com/watch?v=VJYISGaFuCw) - thanks to LastWishSpain
 
-##Prerequisites
-There are a few things to verify before installing Multiverse.
+##前置
+有不少事情需要在安装 Multiverse 前确认.
 
-###Required
-Depending on what build of CraftBukkit you're running, you'll need the matching version of Multiverse. See the table below for  details:
+###必须
+依赖于你运行的 CraftBukkit 版本, 你需要选择 Multiverse 的版本. 查看下面的表格:
 
 <center><table>
 <tr><th>CraftBukkit Version</th><th>Multiverse Version</th></tr>
@@ -24,7 +24,7 @@ Depending on what build of CraftBukkit you're running, you'll need the matching 
 <tr><td>1.1-R5-SNAPSHOT</td><td><a href="http://ci.onarandombox.com/job/Multiverse-Core/">2.4-DEV</a></td></tr>
 </table></center>
 
-To find out your version, go to your console (or in game) and type `version` (or `/version` if in-game). You will see something similar to this:
+你可以在控制台(或游戏中)输入 `version` (或者 `/version`) 来查看版本. 你会看到像这样的信息:
 
 ```none
 ...
@@ -32,12 +32,12 @@ XX:XX:XX [INFO] This server is running Craftbukkit version git-Bukkit-1.1-R1-b18
 ...
 ```
 
-Look closely at the first line, near the end you can see `Implementing API version 1.1-R1` which tells you what version of the Bukkit you're on. If you _only_ see `1.1-R1`, then you're on a **release**. If you see `1.1-R1-SNAPSHOT`, then you're on a **development** build. There you have it, that's your CraftBukkit version, just match it to the table above.
+在第一行附近找, 在最后你会看见 `Implementing API version 1.1-R1`, 这告诉了你你在运行的 Bukkit 版本.如果你 _只_ 看见了 `1.1-R1`, 你就在使用 **正式版**. 如果你看见了 `1.1-R1-SNAPSHOT`, 你就在使用 **开发板** 的构建. 这就是你的 CraftBukkit 版本, 在上面的表格找到它.
 
 ---
 
-###Optional:
-We highly recommend a permissions plugin. All testing occurs with [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/), however you can use any plugin that implements the SuperPerms API. Here are a few others:
+###可选:
+我们非常建议你添加一个权限管理插件. 所有的测试使用 [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/), 但是你可以使用任何实现了 SuperPerms API 的权限插件. 这是一个列表:
 
  - [bPerms](http://dev.bukkit.org/server-mods/bpermissions/)
  - [GroupManager](http://dev.bukkit.org/server-mods/groupmanager/)
@@ -45,22 +45,22 @@ We highly recommend a permissions plugin. All testing occurs with [PermissionsBu
  - [PEX](http://dev.bukkit.org/server-mods/permissionsex/)
  - [Privileges](http://dev.bukkit.org/server-mods/privileges/)
 
-This guide (on the right) will take you through setting up permissions, but if you want to go there now, [click here](permissions).
-## Step 1
-Grab the jar.
-Download the Multiverse-Core JAR from the [release site](http://dev.bukkit.org/server-mods/multiverse-core/files/) or grab a dev build from [the Multiverse 2 Jenkins](http://ci.onarandombox.com/job/Multiverse-Core/)
+这个教程 (右边) 会教你设置权限,  [点这里](permissions).
+## 步骤 1
+下载jar.
+下载 Multiverse-Core JAR 从 [发布页面](http://dev.bukkit.org/server-mods/multiverse-core/files/) 或者构建一个DEV版本 [Multiverse 2 Jenkins](http://ci.onarandombox.com/job/Multiverse-Core/)
 
-There is NO Zip package available. Multiverse-Core (and MV Plugins) will create default configs for you __on the first run__.
+ZIP压缩包是不可以的. Multiverse-Core (和其他 MV 插件) 会在 __第一次启动__ 创建配置文件.
 
-__*Optional:__ Install the [Multiverse-Portals](http://dev.bukkit.org/server-mods/multiverse-portals/files/) or [Multiverse-NetherPortals](http://dev.bukkit.org/server-mods/multiverse-netherportals/files/) plugins!
+__*可选:__ 安装 [Multiverse-Portals](http://dev.bukkit.org/server-mods/multiverse-portals/files/) 或 [Multiverse-NetherPortals](http://dev.bukkit.org/server-mods/multiverse-netherportals/files/) 插件!
 
-Place it in your plugins folder like so:
+像这样把它放进你的文件夹:
 [[/images/install/step1.png]]
 
 ---
 
-## Step 2
-Start your server. That's it. Seriously.
+## 步骤 2
+打开你的服务器. 就是这样. 很严肃.
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
+安装 -> [[基础|Basics]] -> [[权限|Permissions]] -> [[其他?|Others?]]
 </center></h3></td></tr></table>
