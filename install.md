@@ -55,7 +55,7 @@ ZIP压缩包是不可以的. Multiverse-Core (和其他 MV 插件) 会在 __第�
 __*可选:__ 安装 [Multiverse-Portals](http://dev.bukkit.org/server-mods/multiverse-portals/files/) 或 [Multiverse-NetherPortals](http://dev.bukkit.org/server-mods/multiverse-netherportals/files/) 插件!
 
 像这样把它放进你的文件夹:
-[[/images/install/step1.png]]
+[[https://ooo.0o0.ooo/2017/05/13/5916c4eb0b95d.png]]
 
 ---
 
