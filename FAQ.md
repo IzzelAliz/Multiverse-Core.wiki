@@ -1,40 +1,39 @@
-## What is Multiverse-Core?
-Multiverse-Core is a World management plugin. What this means is you can use it to create, delete and manage your different worlds in a Bukkit Server. See the [[Basic Multiverse Tutorial|basics]] for a very brief overview!
+## 什么是Multiverse-Core?
+Multiverse-Core是一个管理世界的插件。意思就是你可以用它来创建，删除或管理你在服务器内的不同世界， 在[[Basic Multiverse Tutorial|basics]] 找到一个非常简短的简介！
 
 
-## Why does it have the '-Core' at the end?
-MultiVerse (note the capital V which is no longer in the name Multiverse-Core) was the old version, but a lot has changed. Multiverse-Core is a _part_ of the [Multiverse 2 package](https://github.com/Multiverse/Multiverse-Core/wiki/Plugins-of-Multiverse-2). What we decided to do was break up MultiVerse into [several smaller plugins](https://github.com/Multiverse/Multiverse-Core/wiki/Plugins-of-Multiverse-2). This way we avoid plugin conflicts. For example, if you, the server admin, want to use a different portal plugin because you think ours sucks, you now can install just [Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki).
+## 为什么它在结尾有'-Core'？
+MultiVerse (注意大写的V，在Multiverse-Core中已被删除) 是它的老版本，但是有不少已经被改变了。Multiverse-Core 是[Multiverse 2 package](https://github.com/Multiverse/Multiverse-Core/wiki/Plugins-of-Multiverse-2)的一部分。我们决定做的是把MultiVerse变成[several smaller plugins](https://github.com/Multiverse/Multiverse-Core/wiki/Plugins-of-Multiverse-2)几个更小的插件。这样我们可以避免插件冲突。举例说，如果作为服务器管理员的你，想要使用其他的传送插件，因为你认为我们的很烂，你可以只选择安装[Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki)。
 
-## What happened to the rest of MultiVerse?
-It has been divided into several plugins. See the [[Plugins of Multiverse 2]]
+## MultiVerse的剩余部分发生了什么改变？
+它被分为了几个插件。请看[[Plugins of Multiverse 2]]。
 
-## I can't load my SKYLANDS worlds!
-Mojang removed the skyland code in Minecraft 1.0.0, replacing it with "the End" chapter of the game.  That included (1) floating island terrain, (2) a gray noontime sky, (3) clouds drawn at very low Y levels.  You have two choices.
+## 我不能加载SKYLANDS(空岛)世界！
+Mojang 在 Minecraft 1.0.0中删除了空岛的代码，将它换成了"the End"(末地)。 这包括了: 1.浮空岛地形 2.一个灰色的中午的天空 3.位置非常低的云。你有两个选择
 
-**Choice A:**  Use a terrain generator plugin like [SkylandsPlus](http://dev.bukkit.org/server-mods/skylandsplus/) to allow players to continue to explore by generating additional chunks. This may cause tearing at the explored edges as it's not the same generator.
+**选项A：** 用地形生成类插件，例如[SkylandsPlus](http://dev.bukkit.org/server-mods/skylandsplus/) 通过附加的区块允许玩家继续探索，如此做可能因使用不同的生成器而使探索过的地图边界出现断层。
 
-**Choice B:**  If your skylands were already pretty mapped out, then use a border plugin like [WorldBorder](http://dev.bukkit.org/server-mods/worldborder/) to stop any more expansion of the world.
+**选项B：**  如果你的空岛在地图边缘，那么使用类似[WorldBorder](http://dev.bukkit.org/server-mods/worldborder/) 的插件来阻止世界的拓展。
 
-In either case, edit your world configuration to use a `NORMAL` environment instead of the old missing `SKYLAND` environment type.  Refine your monster spawning settings to suit your tastes.  If you want permanent day, plugins like [TimeShift](http://dev.bukkit.org/server-mods/timeshift/) can help you with that, too.
+在任何情况下，将这个世界配置中的世界类型从被删除的老版的'SKYLAND'(空岛)改为'NORMAL'(普通)。改善怪物生成来满足你的需求。 如果你想要时间永远停留在某一刻，类似[TimeShift](http://dev.bukkit.org/server-mods/timeshift/) 的插件也可以帮助你。
 
-## Is there a way to have each world's inventories separate from each other?
-Yes. [Multiverse-Inventories](https://github.com/Multiverse/Multiverse-Inventories/wiki) is a plugin designed for this purpose.
+## 有不同的有没有办法分开存储每个世界的物品？
+是的，有。 [Multiverse-Inventories](https://github.com/Multiverse/Multiverse-Inventories/wiki)是一个能满足这种需求的插件。
 
-## After using MultiInv, a Player keeps dying in a specific world!
-Go into that player's file and set their health to a non-0 value. It looks like there is a pull request to fix this [here](https://github.com/Pluckerpluck/MultiInv/pull/2).
+## 在使用MultiInv后， 一个玩家一直在一个特定的世界死亡！
+前往那个玩家的资料然后设定他的生命值为一个非零的数值。看起来这儿有人发请求修复这个漏洞了 [here](https://github.com/Pluckerpluck/MultiInv/pull/2).
 
-## Multiverse says it can't take me to a place because it's unsafe! I know it is!
-Sometimes Minecraft sets the spawn at unacceptable locations (way below the ground) and the Minecraft server will take over spawning of you. MV2 handles this for you so it'll never take you to an unsafe location. However this creates a conflict. To resolve it, just follow these instructions:
-
+## Multiverse说他不能带我去一个不安全的地方，但我知道那里很安全！
+有些情况下Minecraft会在一些让人难以接受的地方设置出生点(地下)然后Minecraft服务器会接管你的出生。MV2会为你处理这个问题，所以你永远不会被传送至一个不安全的地点。但是这造成了一个冲突。通过以下步骤来解决这个问题： 
 `/mvtp myworld`   
-"That world is unsafe"   
+"That world is unsafe(那个世界不安全)"   
 `/mvconfirm`   
-*You are teleported to the world anyway*   
+*You are teleported to the world anyway(总而言之你被传送到了那个世界)*   
 `/mv set spawn `   
-*Now the spawn has been set to an acceptable place*
+*现在那个世界的出生地被设置在了一个可以接受的地方*
 
 
-## 1.8: How does Multiverse handle creative mode?
+## 1.8: Multiverse怎样处理创造模式？
 Multiverse has added a new property, `mode`, to the list of properties on a world. This means you can set the mode on a per-world basis! To change a world to creative, type:
 
     /mvm set mode creative
