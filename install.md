@@ -3,7 +3,7 @@
 安装 -> [[基础|Basics]] -> [[权限|Permissions]] -> [[其他?|Others?]]
 </center></h3></td></tr></table>
 
-欢迎. 我们很高兴你能来到我们谦虚的小wiki. 这是一个_非常_简短的安装说明, 没有太多需要做的!
+欢迎. 我们很高兴你能来到我们谦虚的小wiki. 这是一个 _非常_ 简短的安装说明, 没有太多需要做的!
 
 英语教程 [点这里](http://www.youtube.com/watch?v=CN0MA_TykSk) - 感谢 Koz4Christ
 
