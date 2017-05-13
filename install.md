@@ -5,9 +5,9 @@
 
 欢迎. 我们很高兴你能来到我们谦虚的小wiki. 这是一个_非常_简短的安装说明, 没有太多需要做的!
 
-英语教程 [check here](http://www.youtube.com/watch?v=CN0MA_TykSk) - 感谢 Koz4Christ
+英语教程 [点这里](http://www.youtube.com/watch?v=CN0MA_TykSk) - 感谢 Koz4Christ
 
-西班牙语教程 [check here](http://www.youtube.com/watch?v=VJYISGaFuCw) - thanks to LastWishSpain
+西班牙语教程 [点这里](http://www.youtube.com/watch?v=VJYISGaFuCw) - thanks to LastWishSpain
 
 ##前置
 有不少事情需要在安装 Multiverse 前确认.
