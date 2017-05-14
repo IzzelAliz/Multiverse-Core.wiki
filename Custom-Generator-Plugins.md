@@ -1,5 +1,5 @@
-## About this page
-Here you will find a list of __open source__ generator plugins. If there is no source, the plugin will not be listed. Github is preferred for code hosting. Do not put JAR downloads here.
+## 关于这个页面
+在这里你会找到一堆 __开源__ 的生成插件. If there is no source, the plugin will not be listed. Github is preferred for code hosting. Do not put JAR downloads here.
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
 
