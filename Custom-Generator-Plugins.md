@@ -1,23 +1,23 @@
 ## 关于这个页面
-在这里你会找到一堆 __开源__ 的生成插件. If there is no source, the plugin will not be listed. Github is preferred for code hosting. Do not put JAR downloads here.
+在这里你会找到一堆 __开源__ 的生成插件. 如果没有源代码, 插件就不会放在这里. Github使用来分享代码的, 不要在这里放JAR下载.
 
-You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
+你可以像BukkitFullOfMoon的格式一样添加自己的插件, 但请注意, 如果你不发源代码, 你的条目会被删除.
 
-These are listed in _alphabetical_ order.
+以字母顺序发布.
 
 ---
 
-## How to use generator plugins with Multiverse
+## 如何在Multiverse使用地形插件
 
-1. Place the generator's jar in your plugins folder.
-1. Start your server
-1. Use the generator command. This will verify that the generator loaded properly. You should see its name appear:
+1. 将jar放进插件文件夹.
+1. 启动服务器
+1. 使用构建命令, 这会检查插件是否加载. 如下:
 ```
 /mv gens
 --- Loaded Generator Plugins ---
 CleanroomGenerator SkylandsPlus 
 ```
-4. Then simply use the create command to create the world with a generator.
+4. 接着创建一个世界, 使用插件生成世界.
 ```
 /mv create skyworld2 normal -g CleanroomGenerator
 Starting creation of world 'skyworld2'...
@@ -26,6 +26,7 @@ Complete!
 
 ---
 
+###以下是发布的各种插件
 ##[Banana Image To Map](http://forums.bukkit.org/threads/22623/)
 __Description__: Turn any image into a world! (With custom generator features like stone mushrooms and random torches!)
 
