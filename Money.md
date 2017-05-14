@@ -1,17 +1,17 @@
-**WARNING: This page is super out of date. It's probably wrong.**
+**警告：这页已经非常的过时了，它很可能错了。**
 
-## <a href="#wiki-plugins" name="plugins">Supported Currency Plugins</a>
-Multiverse uses AllPay. This allows us to support a __bunch__ of different economy plugins as well as items. Please check the [AllPay Wiki](https://github.com/FernFerret/AllPay/wiki/Supported-plugins)
+## <a href="#wiki-plugins" name="plugins">支持的经济插件</a>
+Multiverse使用AllPay。这允许我们支持一大堆经济插件和物品。请在 [AllPay Wiki](https://github.com/FernFerret/AllPay/wiki/Supported-plugins)查看。
 
-## <a href="#wiki-price" name="price">Setting the Price to Enter a world</a>
-To set the price to enter a world, simply go to that world and type `/mvm set price X` where x is the amount to enter.
+## <a href="#wiki-price" name="price">设定进入一个世界所需的金钱</a>
+设定进入一个世界所需的金钱，只需要去往那个世界然后输入`/mvm set price X` ，X就是进入所需要的金钱数目。
 
-## <a href="#wiki-item" name="item">But I want to use items!</a>
-Cool, we want you to too! Simply type: `/mvm set currency ITEMID` where ITEMID is a Minecraft item ID. You can find a list of them [here](http://www.minecraftwiki.net/wiki/Item_id).
+## <a href="#wiki-item" name="item">但我想要使用物品！</a>
+很酷么！我们也想让你这么用呢！只需要输入 `/mvm set currency 物品ID` ，物品ID是原版Minecraft中的物品ID。你可以在这里 [here](http://www.minecraftwiki.net/wiki/Item_id)找到它们。
 
-Don't forget to set the price!
+不要忘记设置价钱！
 
-## <a href="#wiki-example" name="example">Let's set the entry to a world named FernWorld to 5 dirt</a>
+## <a href="#wiki-example" name="example">我们来设置进入一个叫FernWorld的世界需要5个泥土吧。</a>
 `/mvm set price 5 FernWorld`   
 `/mvm set currency 3 FernWorld`   
-It's really that easy.
+就是这么简单。
